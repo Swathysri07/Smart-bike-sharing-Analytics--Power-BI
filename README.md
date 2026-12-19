@@ -50,6 +50,10 @@ The project follows a dimensional data modelling approach.
 
 Relationships were established using Station Key, City and Date fields.
 
+## Dashboard Preview
+
+![Smart Bike-Sharing Analytics Dashboard](Dashboard.png)
+
 ## Key Performance Indicators (KPIs)
 
 - Total Bike Stations
